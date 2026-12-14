@@ -24,20 +24,6 @@ Tecnologia feita por estudantes, com qualidade de mercado.
 | ⚙️ | **Automação e dados** | Rotinas repetitivas, integrações e dashboards |
 | 📊 | **Consultoria** | Quem quer entender que tecnologia faz sentido para o seu negócio |
 
-## 🛠️ Nossa stack
-
-### Stack padrão por área
-
-| Área | Stack de referência |
-|---|---|
-| 🧩 **Sistemas web** | Next.js com TypeScript + Spring Boot com Java + PostgreSQL + API REST documentada com OpenAPI/Swagger |
-| 🤖 **IA, RAG e chatbots** | Python + FastAPI + pgvector no PostgreSQL + LangChain ou LlamaIndex |
-| 🌐 **Sites e landing pages** | Next.js ou Astro; CMS ou Webflow quando o cliente precisar editar o conteúdo |
-| ⚙️ **Automação e dados** | Python + n8n |
-| 📱 **Mobile** | Sob demanda: começamos por PWA e avaliamos React Native quando há necessidade de aplicativo |
-
-Em todas as áreas usamos Docker no ambiente local, GitHub e GitHub Actions. Segredos ficam no serviço de implantação, nunca no repositório.
-
 ### Ferramentas por função
 
 | Função | Ferramenta |
