@@ -5,10 +5,8 @@
 **Empresa Júnior de Ciência da Computação da UEPB**
 Tecnologia feita por estudantes, com qualidade de mercado.
 
-<a href="https://lunauepb.github.io"><img src="https://img.shields.io/badge/Site-5B3FA8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site"></a>
-<a href="https://instagram.com/SEU_USUARIO"><img src="https://img.shields.io/badge/Instagram-5B3FA8?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://linkedin.com/company/SEU_USUARIO"><img src="https://img.shields.io/badge/LinkedIn-5B3FA8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:EMAIL_INSTITUCIONAL"><img src="https://img.shields.io/badge/E--mail-5B3FA8?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+<a href="[https://lunauepb.github.io](https://lunauepb.github.io/luna/)"><img src="https://img.shields.io/badge/Site-5B3FA8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site"></a>
+<a href="[https://instagram.com/SEU_USUARIO](https://www.instagram.com/luna.uepb/)"><img src="https://img.shields.io/badge/Instagram-5B3FA8?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 
 </div>
 
