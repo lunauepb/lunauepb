@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/lunauepb/.github/main/profile/banner.png" alt="LUNA — Empresa Júnior de Computação da UEPB" width="100%">
-
 # 🌙 LUNA
 
 **Empresa Júnior de Ciência da Computação da UEPB**
